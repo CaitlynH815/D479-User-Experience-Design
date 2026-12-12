@@ -9,6 +9,7 @@ body {
 }
 
 h2 {
+  font-family: cursive;
   border-bottom: 4px double #024a2b;
 }
 
@@ -21,11 +22,11 @@ header {
 
 header a {
   color: #111112;
+  font-family: cursive;
   text-decoration: none;
 }
 
 h1 {
-  color: ;
   background: radial-gradient(closest-side at 50% 50%, #ffb303 40%, #FD6D9B, #80e0fb, #b8fcea);
   border-radius: 30px;
 }
