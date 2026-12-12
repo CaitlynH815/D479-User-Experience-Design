@@ -1,24 +1,82 @@
+/*GENERAL*/
+*, *::before, *::after {
+    box-sizing: border-box;
+
 body {
-  font-family: sans-serif;
-  margin: auto;
-  max-width: 1280px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #111112;
+  background-color: #b8fcea;
 }
 
-.navbar {
-  background-color: #313236;
-  border-radius: 2px;
-  max-width: 800px;
+header {
+  display: block;
+  text-align: center;
+  font-size: larger;
 }
 
-.navbar a {
-  color: #aaa;
-  display: inline-block;
-  font-size: 15px;
-  padding: 10px;
+header a {
+  color: #111112;
   text-decoration: none;
 }
 
-.navbar a:hover {
-  color: #ffffff;
+h1 {
+  color: ;
+  background: radial-gradient(closest-side at 50% 50%, #ffb303 40%, #FD6D9B, #80e0fb, #b8fcea);
+  border-radius: 30px;
 }
 
+nav {
+  display: block;
+  background-color: #80e0fb;
+  padding: 10px;
+  margin: 0px;
+  border: 2px solid #024a2b;
+  border-radius: 15px;
+}
+
+nav a {
+  display: inline-block;
+  color: #111112;
+  text-decoration: none;
+  padding: 10px;
+  margin: 0px;
+  border-radius: 23px;
+}
+
+nav a:hover {
+  background: radial-gradient(#ffb303, #fd96b7 75%);
+  border: 2px solid #024a2b;
+  text-decoration: underline;
+}
+
+.active {
+  background: radial-gradient(#ffb303, #fd96b7 75%);
+  border: 2px solid #024a2b;
+  text-decoration: underline;
+}
+
+h2 {
+  border-bottom: 4px double #024a2b;
+}
+
+footer {
+  display: block;
+  text-align: center;
+  background-color: #80e0fb;
+  padding: 45px;
+}
+
+footer a {
+  display: inline-block;
+  color: #111112;
+  padding: 8px;
+  margin: 0px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+footer a:hover {
+  background: radial-gradient(#ffb303, #fd96b7 75%);
+  text-decoration: underline;
+  border: 2px solid #024a2b;
+}
